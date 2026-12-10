@@ -3,8 +3,8 @@
  * 문제: 민트 초코 우유 (L12)
  * 링크: https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/mint-choco-milk/description
  * 유형: Simulation, BFS
- * 수행 시간: <시간>ms / 메모리: <메모리>MB
- * 제출: <YYYY-MM-DD HH:MM>
+ * 수행 시간: 242ms / 메모리: 16MB
+ * 제출: 2026-12-11 01:03
  */
 import java.util.*;
 import java.io.*;
