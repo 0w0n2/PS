@@ -1,4 +1,4 @@
-# 호수의 물결
+# [L13] 호수의 물결
 
 [문제 링크](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/wave-of-lake/description)
 
