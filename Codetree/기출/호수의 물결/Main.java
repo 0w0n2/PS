@@ -1,6 +1,6 @@
 /*
  * [코드트리] 기출
- * 문제: 호수의 물결
+ * 문제: 호수의 물결 (L13)
  * 링크: https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/wave-of-lake/description
  * 유형: Simulation, BFS
  * 수행 시간: 337ms / 메모리: 22MB
